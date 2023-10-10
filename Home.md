@@ -8,8 +8,7 @@ Welcome to the official documentation for the Physical Cognition Lab. This wiki 
 At [Your Organization Name], we believe in an inclusive approach to collaboration. As such, we grant read and download access to all members of our organization. However, for creating new repositories or modifying existing ones, you will need to request access from our administrators. Please contact any of the following individuals for repository access:
 
 - Tommaso: [t.ghilardi@bbk.ac.uk](mailto:t.ghilardi@bbk.ac.uk)
-- Ori: [ori@example.com](mailto:ori@example.com)
-- Christina: [christina@example.com](mailto:christina@example.com)
+- Christina: [c.soderberg@bbk.ac.uk](mailto:c.soderberg@bbk.ac.uk)
 
 Please make sure to provide them with the necessary details, including the name and purpose of the repository you want to create or modify. Our administrators will assist you with the access request process.
 
